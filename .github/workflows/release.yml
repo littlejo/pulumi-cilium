@@ -103,10 +103,7 @@ jobs:
         run: make build_nodejs PROVIDER_VERSION="${GITHUB_REF_NAME#v}"
       - name: Publish the SDK
         working-directory: sdk/nodejs/bin
-        env:
-          # Only needed for the first publication: afterwards, configure trusted publishing on npmjs.com
-          # and delete the NPM_TOKEN secret.
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        # Authenticated by npm trusted publishing (OIDC): no token needed.
         run: |
           # Pre-releases must not become the "latest" version.
           case "${GITHUB_REF_NAME}" in
