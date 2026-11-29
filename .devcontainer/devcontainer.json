@@ -11,7 +11,7 @@
       "version": "24"
     },
     "ghcr.io/devcontainers/features/python:1": {
-      "version": "3.13"
+      "version": "3.15"
     },
     // kind runs the clusters of the examples in Docker.
     "ghcr.io/devcontainers/features/docker-in-docker:2": {},
