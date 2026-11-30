@@ -7,7 +7,7 @@
       "version": "1.27",
       "golangciLintVersion": "2.15.0"
     },
-    "ghcr.io/devcontainers/features/node:1": {
+    "ghcr.io/devcontainers/features/node:2": {
       "version": "24"
     },
     "ghcr.io/devcontainers/features/python:1": {
