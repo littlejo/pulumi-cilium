@@ -15,7 +15,7 @@ concurrency:
 
 env:
   # renovate: datasource=github-releases depName=pulumi/pulumi
-  PULUMI_VERSION: 3.278.0
+  PULUMI_VERSION: 3.279.0
 
 jobs:
   lint:
