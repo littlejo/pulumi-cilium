@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # renovate: datasource=github-releases depName=pulumi/pulumi
-PULUMI_VERSION=3.278.0
+PULUMI_VERSION=3.280.0
 # renovate: datasource=github-releases depName=kubernetes-sigs/kind
 KIND_VERSION=v0.33.0
 
