@@ -18,7 +18,7 @@ import (
 
 // defaultCiliumVersion is the version installed when CILIUM_VERSION is not set.
 // renovate: datasource=github-releases depName=cilium/cilium
-const defaultCiliumVersion = "1.20.5"
+const defaultCiliumVersion = "1.20.6"
 
 func TestMain(m *testing.M) {
 	// The programs run in place, so they can reference the SDKs with relative paths, and the provider is
