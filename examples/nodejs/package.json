@@ -3,7 +3,7 @@
     "main": "index.ts",
     "devDependencies": {
         "@types/node": "^24.0.0",
-        "typescript": "^5.9.0"
+        "typescript": "^7.0.0"
     },
     "dependencies": {
         "@littlejo/cilium": "file:../../sdk/nodejs/bin",
