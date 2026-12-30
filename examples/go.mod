@@ -2,7 +2,7 @@ module github.com/littlejo/pulumi-cilium/examples
 
 go 1.27.0
 
-require github.com/pulumi/providertest v0.8.0
+require github.com/pulumi/providertest v0.9.0
 
 require (
 	github.com/BurntSushi/toml v1.6.0 // indirect
